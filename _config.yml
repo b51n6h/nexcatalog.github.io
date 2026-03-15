@@ -1,0 +1,20 @@
+# Jekyll configuration for GitHub Pages
+# Disable Jekyll processing for static site
+markdown: kramdown
+theme: null
+
+# Metadata
+title: nexCatalog
+description: Discover, compare, and review the best software tools for your business
+url: https://nexcatalog.com
+author: nexCatalog Team
+
+# Build settings
+plugins: []
+exclude:
+  - .gitignore
+  - README.md
+  - package.json
+
+# Disable Jekyll processing
+include: [".nojekyll"]
